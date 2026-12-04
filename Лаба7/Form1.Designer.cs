@@ -41,6 +41,7 @@
             buttonSortName = new Button();
             labelExcellentCount = new Label();
             button1 = new Button();
+            button2 = new Button();
             ((System.ComponentModel.ISupportInitialize)dataGridViewStudents).BeginInit();
             SuspendLayout();
             // 
@@ -170,11 +171,21 @@
             button1.UseVisualStyleBackColor = true;
             button1.Click += button1_Click;
             // 
+            // button2
+            // 
+            button2.Location = new Point(888, 224);
+            button2.Name = "button2";
+            button2.Size = new Size(75, 23);
+            button2.TabIndex = 12;
+            button2.Text = "Кнопка";
+            button2.UseVisualStyleBackColor = true;
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(1031, 532);
+            Controls.Add(button2);
             Controls.Add(button1);
             Controls.Add(labelExcellentCount);
             Controls.Add(labelStatus);
@@ -198,5 +209,6 @@
         }
 
         private Button button1;
+        private Button button2;
     }
 }

@@ -3,16 +3,20 @@
   "WorkspaceRootPath": "C:\\Users\\chuma\\source\\repos\\\u041B\u0430\u0431\u04307\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{BDDEE456-C10A-495F-AAD3-2285DDF6CE43}|\u041B\u0430\u0431\u04307\\\u041B\u0430\u0431\u04307.csproj|c:\\users\\chuma\\source\\repos\\\u043B\u0430\u0431\u04307\\\u043B\u0430\u0431\u04307\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BDDEE456-C10A-495F-AAD3-2285DDF6CE43}|\u041B\u0430\u0431\u04307\\\u041B\u0430\u0431\u04307.csproj|solutionrelative:\u043B\u0430\u0431\u04307\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7F49E4E0-D560-C565-DD94-D7C847536AAE}|\u041B\u0430\u0431\u04307\\\u041B\u0430\u0431\u04307.csproj|c:\\users\\chuma\\source\\repos\\\u043B\u0430\u0431\u04307\\\u043B\u0430\u0431\u04307\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7F49E4E0-D560-C565-DD94-D7C847536AAE}|\u041B\u0430\u0431\u04307\\\u041B\u0430\u0431\u04307.csproj|solutionrelative:\u043B\u0430\u0431\u04307\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{BDDEE456-C10A-495F-AAD3-2285DDF6CE43}|\u041B\u0430\u0431\u04307\\\u041B\u0430\u0431\u04307.csproj|c:\\users\\chuma\\source\\repos\\\u043B\u0430\u0431\u04307\\\u043B\u0430\u0431\u04307\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BDDEE456-C10A-495F-AAD3-2285DDF6CE43}|\u041B\u0430\u0431\u04307\\\u041B\u0430\u0431\u04307.csproj|solutionrelative:\u043B\u0430\u0431\u04307\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7F49E4E0-D560-C565-DD94-D7C847536AAE}|\u041B\u0430\u0431\u04307\\\u041B\u0430\u0431\u04307.csproj|c:\\users\\chuma\\source\\repos\\\u043B\u0430\u0431\u04307\\\u043B\u0430\u0431\u04307\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F49E4E0-D560-C565-DD94-D7C847536AAE}|\u041B\u0430\u0431\u04307\\\u041B\u0430\u0431\u04307.csproj|solutionrelative:\u043B\u0430\u0431\u04307\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{BDDEE456-C10A-495F-AAD3-2285DDF6CE43}|\u041B\u0430\u0431\u04307\\\u041B\u0430\u0431\u04307.csproj|c:\\users\\chuma\\source\\repos\\\u043B\u0430\u0431\u04307\\\u043B\u0430\u0431\u04307\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{BDDEE456-C10A-495F-AAD3-2285DDF6CE43}|\u041B\u0430\u0431\u04307\\\u041B\u0430\u0431\u04307.csproj|C:\\Users\\chuma\\source\\repos\\\u041B\u0430\u0431\u04307\\\u043B\u0430\u0431\u04307\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{BDDEE456-C10A-495F-AAD3-2285DDF6CE43}|\u041B\u0430\u0431\u04307\\\u041B\u0430\u0431\u04307.csproj|solutionrelative:\u043B\u0430\u0431\u04307\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F49E4E0-D560-C565-DD94-D7C847536AAE}|\u041B\u0430\u0431\u04307\\\u041B\u0430\u0431\u04307.csproj|c:\\users\\chuma\\source\\repos\\\u043B\u0430\u0431\u04307\\\u043B\u0430\u0431\u04307\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F49E4E0-D560-C565-DD94-D7C847536AAE}|\u041B\u0430\u0431\u04307\\\u041B\u0430\u0431\u04307.csproj|solutionrelative:\u043B\u0430\u0431\u04307\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,11 +26,23 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\chuma\\source\\repos\\\u041B\u0430\u0431\u04307\\\u041B\u0430\u0431\u04307\\Form1.cs",
+              "RelativeDocumentMoniker": "\u041B\u0430\u0431\u04307\\Form1.cs",
+              "ToolTip": "C:\\Users\\chuma\\source\\repos\\\u041B\u0430\u0431\u04307\\\u041B\u0430\u0431\u04307\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "\u041B\u0430\u0431\u04307\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T10:50:33.444Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
             },
             {
               "$type": "Document",
@@ -36,20 +52,20 @@
               "RelativeDocumentMoniker": "\u041B\u0430\u0431\u04307\\Form1.cs",
               "ToolTip": "C:\\Users\\chuma\\source\\repos\\\u041B\u0430\u0431\u04307\\\u041B\u0430\u0431\u04307\\Form1.cs",
               "RelativeToolTip": "\u041B\u0430\u0431\u04307\\Form1.cs",
-              "ViewState": "AgIAAHsAAAAAAAAAAAAswIoAAAANAAAAAAAAAA==",
+              "ViewState": "AgIAAJUAAAAAAAAAAAAowK8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-04T10:14:53.123Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
               "Title": "Form1.Designer.cs",
               "DocumentMoniker": "C:\\Users\\chuma\\source\\repos\\\u041B\u0430\u0431\u04307\\\u041B\u0430\u0431\u04307\\Form1.Designer.cs",
               "RelativeDocumentMoniker": "\u041B\u0430\u0431\u04307\\Form1.Designer.cs",
               "ToolTip": "C:\\Users\\chuma\\source\\repos\\\u041B\u0430\u0431\u04307\\\u041B\u0430\u0431\u04307\\Form1.Designer.cs",
               "RelativeToolTip": "\u041B\u0430\u0431\u04307\\Form1.Designer.cs",
-              "ViewState": "AgIAAHcAAAAAAAAAAAAowJYAAAAyAAAAAAAAAA==",
+              "ViewState": "AgIAAHYAAAAAAAAAAAAowMcAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-04T10:09:41.746Z",
               "EditorCaption": ""
@@ -63,8 +79,7 @@
               "ToolTip": "C:\\Users\\chuma\\source\\repos\\\u041B\u0430\u0431\u04307\\\u041B\u0430\u0431\u04307\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "RelativeToolTip": "\u041B\u0430\u0431\u04307\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T10:07:12.647Z",
-              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+              "WhenOpened": "2026-12-04T10:07:12.647Z"
             }
           ]
         }
