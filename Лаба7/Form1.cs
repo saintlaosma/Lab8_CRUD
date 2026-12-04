@@ -170,5 +170,10 @@ namespace Лаба7
                 studentsTable.DefaultView.Sort = "FullName ASC";
             }
         }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
